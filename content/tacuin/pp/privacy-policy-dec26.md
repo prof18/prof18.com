@@ -1,75 +1,104 @@
----
-title: "Tacuin - Privacy Policy"
-description: "Privacy Policy for the Tacuin app"
-date: "2026-12-27"
----
+# Privacy Policy
 
-This privacy policy applies to the Tacuin app for Android and iOS (the "Application"), published by Marco Gomiero (the "Service Provider").
+This privacy policy applies to the Tacuin app for mobile devices, together with any related services operated by Marco Gomiero (collectively, the "Application"). Marco Gomiero is hereby referred to as the "Service Provider".
 
-**Summary**
+## Information Collection and Use
 
-Your wallet stays on your device. If you turn on sync, it is encrypted on your device before it goes to storage that you choose, and only your devices hold the key. The Application has no accounts, no ads and no server of its own. The Service Provider receives only crash reports, which you can turn off, and an anonymous count of users.
+The Application collects information when you download and use it. This information may include information such as
 
-**Information that stays on your device**
+- Your device's Internet Protocol address
+- The pages of the Application that you visit, the time and date of your visit, the time spent on those pages
+- The time spent on the Application
+- your mobile operating system you use
 
-Everything you enter in the Application is stored on your device: entries, amounts, categories, notes, subscriptions, your balance and your settings. The Application's database is excluded from cloud backups. The Service Provider never receives any of this information, and it is not sold, shared or used for advertising.
+## Cookies and tracking technologies
 
-**Sync (optional)**
+The Application or its third-party SDKs may use cookies, SDKs, pixels, and similar technologies to support functionality, analytics, or service delivery. Where required by applicable law, the Service Provider will obtain consent before using non-essential tracking technologies.
 
-Sync is off until you turn it on. It uses a WebDAV server that you choose, and the Application connects to it directly over HTTPS.
+## Your Rights
 
-*   Your wallet data is encrypted on your device before it is uploaded. The key is created on your device, and only the devices you add to the wallet have it. The recovery code that you save can restore it, so keep that code private.
-*   The server can see technical information, such as the names, sizes and times of the encrypted files, a random wallet identifier and your IP address. It handles this information under its own privacy policy.
-*   The address, user name and password of the server are stored in secure storage on your device, and are sent only to that server.
+You may request access to, correction of, or deletion of your personal data held by the Service Provider. To exercise these rights, or to withdraw consent where processing is based on consent, contact the Service Provider at mgp.dev.studio@gmail.com.
 
-The Service Provider has no access to your server, your password or your key, and can't recover them for you.
+## Your California privacy rights (CCPA/CPRA)
 
-**Crash reports**
+If you are a California resident, you have the right to know what personal information is collected, the right to delete personal information, the right to opt out of the sale or sharing of personal information, and the right to non-discrimination for exercising these rights. To exercise your CCPA/CPRA rights, contact the Service Provider at mgp.dev.studio@gmail.com.
 
-When the Application crashes, it sends a report through Firebase Crashlytics, a Google service, so that the Service Provider can find and fix the problem. A report contains the technical details of the crash, the device model, the operating system and Application versions, and random identifiers of the installation. Crashlytics also receives basic information about app sessions, such as when one starts, to calculate how many are free of crashes. Google receives your IP address when the Application connects to it.
+The Service Provider may use the information you provide to send important information, required notices, and, where permitted by law, marketing communications.
 
-The Application doesn't add your amounts, balances, descriptions, notes or category names to crash reports.
+For a better experience while using the Application, the Service Provider may require you to provide certain personally identifiable information. The information the Service Provider requests will be retained and used as described in this privacy policy.
 
-Crash reports are on by default. You can turn them off at any time in the Application's settings. Google keeps crash reports and their identifiers for 90 days before it starts deleting them.
+## Third Party Access
 
-**User count**
+Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
 
-The Application uses TelemetryDeck, a privacy-focused service based in Germany, to count how many people use it. When you use the Application, it sends a signal that a session started, with an anonymized identifier of the installation and technical information such as the device model, the operating system and Application versions, and the language, region and time zone settings. It contains nothing you entered in the Application. TelemetryDeck doesn't store IP addresses.
+## International Data Transfers
 
-**Third-party services**
+The Service Provider or its third-party service providers may transfer personal data to countries outside your country of residence, including outside the European Economic Area (EEA). Where applicable law requires safeguards for international transfers, the Service Provider will use appropriate mechanisms.
 
-These services process information on behalf of the Service Provider, under their own privacy policies:
+- Standard Contractual Clauses (SCCs) approved by the European Commission
+- Adequacy decisions or other legally recognized transfer mechanisms
+- Your consent, where required and legally permitted
 
-*   [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
-*   [TelemetryDeck](https://telemetrydeck.com/privacy/)
+Data protection laws in other countries may differ from those in your jurisdiction. Where required by law, the Service Provider will apply appropriate safeguards and obtain any consent required for the transfer.
 
-They may process information in countries outside your own. The Service Provider may also disclose the information it holds when the law requires it.
+Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:
 
-**Permissions**
+- [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
+- [RevenueCat](https://www.revenuecat.com/privacy)
 
-*   **Internet**, for sync, crash reports and the user count.
-*   **Biometrics or screen lock** (optional), to lock the Application. Your device does the check, and the Application never receives your fingerprint, face or passcode.
-*   **Camera** (optional), only to scan the pairing code when you add a device to your wallet.
+The Service Provider may disclose User Provided and Automatically Collected Information:
 
-**Deleting your data**
+- as required by law, such as to comply with a subpoena, or similar legal process;
+- when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request;
+- with their trusted services providers who work on their behalf, do not have an independent use of the information the Service Provider discloses to them, and have agreed to adhere to the rules set forth in this privacy statement.
 
-*   "Reset wallet" in the Application's settings deletes the wallet from your device. Uninstalling the Application removes its database too.
-*   Files on your sync server stay there until you delete them from the server yourself.
-*   To stop crash reports, turn them off in the settings. To stop the user count, uninstall the Application.
-*   Crash reports and the user count aren't linked to your name or email address, so the Service Provider usually can't tell which ones came from you. You can still send a deletion request to the address below.
+## Opt-Out Rights
 
-**Children**
+You can stop further collection of information from your mobile device by uninstalling the Application. Uninstalling will stop the Application from collecting data from your device, but it does not automatically delete information that has already been transmitted to the Service Provider or to third parties.
 
-The Application is not intended for children under 16, and the Service Provider does not knowingly collect personal information from them.
+To request deletion of your personal data, to withdraw consent, or to exercise any of your rights, contact the Service Provider at mgp.dev.studio@gmail.com.
 
-**Your rights**
+## Data Retention Policy
 
-Data protection laws, including the GDPR and the CCPA/CPRA, may give you the right to access, correct or delete your personal data, or to object to its use. To exercise these rights, write to mgp.dev.studio@gmail.com.
+The Service Provider retains personal data based on its necessity for the stated purposes:
 
-**Changes**
+- User Provided Data: Retained for the duration of your use of the Application plus 12 months thereafter, unless longer retention is required by law
+- Automatically Collected Data: Retained for up to 24 months from collection, unless longer retention is required for legal compliance
+- Aggregated and Anonymized Data: Retained indefinitely as it no longer identifies you
+- Data required for legal compliance: Retained as long as required by applicable law
 
-This privacy policy may be updated from time to time. Changes are posted on this page. This policy is effective as of 2026-12-27.
+You may request deletion of your personal data, subject to any legal obligation to retain it. If you want the Service Provider to delete User Provided Data submitted through the Application, please contact them at mgp.dev.studio@gmail.com. Please note that some User Provided Data may be required for the Application to function properly.
 
-**Contact**
+## Children
 
-If you have questions about privacy in the Application, contact the Service Provider at mgp.dev.studio@gmail.com.
+The Application is not intended for children under 16 years of age, or such higher age as required by applicable law. The Service Provider does not knowingly solicit data from children or market the Application to them.
+
+Where parental or guardian consent is required under applicable law, the Application is not intended for use without that consent. The Service Provider does not knowingly collect personally identifiable information from children under 16 years of age in violation of applicable law. In the event the Service Provider discovers that a child has provided personal information, the Service Provider will immediately delete this from their servers. If you are a parent or guardian and you are aware that your child has provided the Service Provider with personal information, please contact the Service Provider (mgp.dev.studio@gmail.com) so that they will be able to take the necessary actions.
+
+## Security
+
+The Service Provider is concerned about safeguarding the confidentiality of your information. The Service Provider provides physical, electronic, and procedural safeguards to protect information the Service Provider processes and maintains.
+
+## Data Breach Notification
+
+If a data breach occurs that affects your personal data, the Service Provider will notify you in accordance with applicable legal requirements, including, where required, providing information about the nature of the breach and the steps being taken to address it.
+
+## Changes
+
+The Service Provider may update this Privacy Policy from time to time. The Service Provider will notify you of material changes by posting the updated Privacy Policy with an effective date. Where required by law, the Service Provider will seek your consent to material changes before they take effect.
+
+Previous versions of this Privacy Policy will be maintained and made available upon request by contacting the Service Provider at mgp.dev.studio@gmail.com.
+
+This privacy policy is effective as of 2026-12-27
+
+## Your Consent
+
+Where processing is based on consent, you provide that consent by affirmatively opting in to the relevant feature or action. You may withdraw consent at any time without affecting processing carried out before withdrawal. Processing based on other lawful bases is carried out as described above.
+
+## Contact Us
+
+If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at mgp.dev.studio@gmail.com.
+
+* * *
+
+This privacy policy page was generated by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
